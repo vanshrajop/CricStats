@@ -1,0 +1,4 @@
+# CricStats uses only the Python 3 standard library.
+# No pip packages are required.
+# If Tkinter is missing on Ubuntu or Debian, run the following in the terminal.
+# sudo apt update && sudo apt install -y python3-tk
